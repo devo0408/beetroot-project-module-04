@@ -5,9 +5,11 @@
 #ifndef BEETROOT_PROJECT_MODULE_04_APP_H
 #define BEETROOT_PROJECT_MODULE_04_APP_H
 
+#include "main.h"
+
 typedef struct
 {
-    // todo: add new parameters here
+    I2C_HandleTypeDef *hi2c;
 } App_Params_t;
 
 void App_Init (const App_Params_t* params);

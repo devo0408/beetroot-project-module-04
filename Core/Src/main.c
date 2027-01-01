@@ -93,7 +93,11 @@ int main(void)
   MX_DMA_Init();
   MX_I2C1_Init();
   /* USER CODE BEGIN 2 */
-  App_Params_t app_params = {}; // todo: please extend me
+
+  App_Params_t app_params = {
+    .hi2c = &hi2c1
+  };
+
   App_Init(&app_params);
 
   App_Run();
