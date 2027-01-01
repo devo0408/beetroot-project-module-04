@@ -35,7 +35,12 @@ enable_language(C ASM)
 add_executable(${CMAKE_PROJECT_NAME}
         Core/Inc/app.h
         Core/Inc/app.h
-        Core/Src/app.c)
+        Core/Src/app.c
+        Core/Inc/logger/i2c_bus.h
+        Core/Src/logger/i2c_bus.c
+        Core/Inc/logger/i2c_analyzer.h
+        Core/Src/logger/i2c_analyzer.c
+        Core/Inc/logger/i2c_defs.h)
 
 # Add STM32CubeMX generated sources
 add_subdirectory(cmake/stm32cubemx)
